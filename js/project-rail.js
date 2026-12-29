@@ -33,10 +33,11 @@ export const initProjectRail = () => {
     if (!rawScreens.length) return;
 
     const groupRank = {
-        ia: 0,
-        data: 1,
-        "automation-backend": 2,
-        other: 3,
+        applications: 0,
+        ia: 1,
+        data: 2,
+        "automation-backend": 3,
+        other: 4,
     };
     const screens = rawScreens
         .map((screen, index) => ({ screen, index, group: getScreenGroup(screen) }))
@@ -49,6 +50,7 @@ export const initProjectRail = () => {
     navList.innerHTML = "";
 
     const getGroupLabel = (group) => {
+        if (group === "applications") return "Applications";
         if (group === "automation-backend") return "Automation / Backend";
         if (group === "ia") return "IA";
         if (group === "data") return "Data / Analytics";

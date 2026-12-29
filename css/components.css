@@ -3732,6 +3732,15 @@ details.inline-preview-toggle[open] > .formation-details {
     padding-bottom: 2px;
 }
 
+/* LEAD : deux phrases de presentation sous le role */
+.launch__lead {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-soft);
+    max-width: 58ch;
+}
+
 /* META : info read-only, pas de pill interactive. On reste sur du mono
    caps avec un petit dot vert separateur entre chaque item (signale
    "info statique" plutot que "tag cliquable"). */
@@ -3954,6 +3963,7 @@ details.inline-preview-toggle[open] > .formation-details {
 .launch__pill,
 .launch__title,
 .launch__role,
+.launch__lead,
 .launch__meta,
 .launch__ctas,
 .launch__details,
@@ -3965,6 +3975,7 @@ details.inline-preview-toggle[open] > .formation-details {
 .launch__pill    { animation-delay: 80ms; }
 .launch__title   { animation-delay: 150ms; }
 .launch__role    { animation-delay: 260ms; }
+.launch__lead    { animation-delay: 320ms; }
 .launch__meta    { animation-delay: 380ms; }
 .launch__ctas    { animation-delay: 500ms; }
 .launch__details { animation-delay: 600ms; }
@@ -3978,6 +3989,7 @@ details.inline-preview-toggle[open] > .formation-details {
     .launch__pill,
     .launch__title,
     .launch__role,
+    .launch__lead,
     .launch__meta,
     .launch__ctas,
     .launch__details,
@@ -4204,6 +4216,14 @@ details.inline-preview-toggle[open] > .formation-details {
     background-size: 100% 100%;
     background-repeat: no-repeat;
     padding-bottom: 2px;
+}
+
+.bass__lead {
+    margin: 16px 0 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-soft);
+    max-width: 58ch;
 }
 
 .bass__portrait-frame {

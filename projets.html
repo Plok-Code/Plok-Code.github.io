@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tous les projets d'Idris NAULLEAU-AURIAL : dashboards BI, applications web, automatisation et outils IA / Data.">
+  <meta name="description" content="Les projets d'Idris NAULLEAU-AURIAL : Incendie France, scraper d'offres d'emploi, automatisation, data et IA.">
   <meta property="og:title" content="Projets — Idris NAULLEAU-AURIAL">
-  <meta property="og:description" content="Découvrez les projets Data, IA et Backend d'Idris NAULLEAU-AURIAL : BI, Python, automatisation.">
+  <meta property="og:description" content="Incendie France, scraper d'offres d'emploi, automatisation, data et IA.">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <meta name="robots" content="index, follow">
@@ -99,6 +99,62 @@
         </aside>
 
         <div class="project-rail" id="project-rail" tabindex="0" aria-label="Défilement des projets">
+          <section class="project-screen reveal" id="app-incendie-france" data-project-screen data-type="project"
+            data-nav-label="Incendie France [Suivi des incendies]" data-nav-group="applications">
+            <article class="card project-card">
+              <div class="project-card__header">
+                <a class="project-card__title project-card__title-link" href="https://incendiefrance.fr/" target="_blank" rel="noreferrer">
+                  <p class="kicker">Application web</p>
+                  <h3>Incendie France : suivi des incendies et de la qualité de l'air</h3>
+                </a>
+              <a class="project-card__arrow-link" href="https://incendiefrance.fr/" target="_blank" rel="noreferrer" aria-label="Ouvrir : Incendie France [Suivi des incendies]">
+                <span aria-hidden="true">&#x2197;</span>
+              </a>
+              </div>
+              <a class="project-card__media-link" href="https://incendiefrance.fr/" target="_blank" rel="noreferrer"
+                aria-label="Ouvrir : Incendie France [Suivi des incendies]">
+                <img class="project-image" src="assets/images/incendiefrance.jpg"
+                  alt="Écran d'accueil d'Incendie France avec l'avis pour Bordeaux."
+                  loading="lazy">
+              </a>
+              <p><strong>Contexte :</strong> projet personnel lancé à l'été 2026. L'application est gratuite.</p>
+              <p><strong>Objectif :</strong> savoir si on peut ouvrir ses fenêtres quand il y a un feu à proximité, à partir des feux repérés par
+                satellite, du vent et de la qualité de l'air.</p>
+              <p><strong>Technique :</strong> TypeScript, données de la NASA, d'Open-Meteo et de sensor.community, tests automatiques.</p>
+              <div class="project-meta">
+                <span class="pill">Statut : en ligne</span>
+              </div>
+            </article>
+          </section>
+
+          <section class="project-screen reveal" id="app-scraper-offres" data-project-screen data-type="project"
+            data-nav-label="Scraper d'offres d'emploi [App Python]" data-nav-group="applications">
+            <article class="card project-card">
+              <div class="project-card__header">
+                <a class="project-card__title project-card__title-link" href="https://github.com/Plok-Code/scraper-offres-emploi" target="_blank" rel="noreferrer">
+                  <p class="kicker">Application à installer</p>
+                  <h3>Scraper d'offres d'emploi</h3>
+                </a>
+              <a class="project-card__arrow-link" href="https://github.com/Plok-Code/scraper-offres-emploi" target="_blank" rel="noreferrer" aria-label="Ouvrir : Scraper d'offres d'emploi [App Python]">
+                <span aria-hidden="true">&#x2197;</span>
+              </a>
+              </div>
+              <a class="project-card__media-link" href="https://github.com/Plok-Code/scraper-offres-emploi" target="_blank" rel="noreferrer"
+                aria-label="Ouvrir : Scraper d'offres d'emploi [App Python]">
+                <img class="project-image" src="assets/images/scraper-offres.jpg"
+                  alt="Liste d'offres dans le scraper d'offres d'emploi."
+                  loading="lazy">
+              </a>
+              <p><strong>Contexte :</strong> projet personnel, gratuit, avec le code ouvert sur GitHub.</p>
+              <p><strong>Objectif :</strong> récupérer les offres d'emploi selon ses métiers et sa zone, et suivre ses candidatures. Il
+                s'utilise sans savoir coder et les données restent sur l'ordinateur.</p>
+              <p><strong>Technique :</strong> Python, FastAPI, SQLite et HTMX.</p>
+              <div class="project-meta">
+                <span class="pill">Statut : disponible sur GitHub</span>
+              </div>
+            </article>
+          </section>
+
           <section class="project-screen reveal" id="outils-netflix-app" data-project-screen data-type="project"
             data-nav-label="Pépite Production [App de recommendation de contenus]" data-nav-group="data">
             <article class="card project-card">
@@ -263,7 +319,7 @@
       <section class="projects-cinema" aria-label="Projets — pellicule cinéma">
         <header class="projects-cinema__header">
           <h2 class="projects-cinema__heading">Mes projets</h2>
-          <p class="projects-cinema__subtitle">5 productions en Data, IA et Backend. Faites defiler la pellicule et cliquez sur une image pour en savoir plus.</p>
+          <p class="projects-cinema__subtitle">7 projets. Faites défiler la pellicule et cliquez sur une image pour en savoir plus.</p>
         </header>
 
         <!-- PELLICULE : strip horizontal scrollable, perforations en
@@ -273,6 +329,32 @@
 
             <button class="projects-cinema__frame" type="button"
               data-projects-frame data-reel="01"
+              data-title="Incendie France"
+              data-kicker="Application web"
+              data-image="assets/images/incendiefrance.jpg"
+              data-status="en ligne"
+              data-href="https://incendiefrance.fr/"
+              data-synopsis="Application gratuite pour savoir si on peut ouvrir ses fenêtres quand il y a un feu à proximité.">
+              <span class="projects-cinema__frame-reel">APPLICATION</span>
+              <img class="projects-cinema__frame-img" src="assets/images/incendiefrance-portrait.jpg" alt="" loading="lazy">
+              <span class="projects-cinema__frame-title">Incendie France</span>
+            </button>
+
+            <button class="projects-cinema__frame" type="button"
+              data-projects-frame data-reel="02"
+              data-title="Scraper d'offres d'emploi"
+              data-kicker="Application à installer"
+              data-image="assets/images/scraper-offres.jpg"
+              data-status="disponible sur GitHub"
+              data-href="https://github.com/Plok-Code/scraper-offres-emploi"
+              data-synopsis="Récupère les offres d'emploi selon ses métiers et sa zone, et permet de suivre ses candidatures.">
+              <span class="projects-cinema__frame-reel">APPLICATION</span>
+              <img class="projects-cinema__frame-img" src="assets/images/scraper-offres-portrait.jpg" alt="" loading="lazy">
+              <span class="projects-cinema__frame-title">Scraper d'offres</span>
+            </button>
+
+            <button class="projects-cinema__frame" type="button"
+              data-projects-frame data-reel="03"
               data-title="Cadris.ai - SaaS Agentique pour l'architecture de projets num&eacute;riques"
               data-kicker="IA"
               data-image="assets/images/cadris1.png"
@@ -285,7 +367,7 @@
             </button>
 
             <button class="projects-cinema__frame" type="button"
-              data-projects-frame data-reel="02"
+              data-projects-frame data-reel="04"
               data-title="Apprendre avec la Science [App Python, Scraping, LLM]"
               data-kicker="IA"
               data-image="assets/images/apprendre1.png"
@@ -298,7 +380,7 @@
             </button>
 
             <button class="projects-cinema__frame" type="button"
-              data-projects-frame data-reel="03"
+              data-projects-frame data-reel="05"
               data-title="P&eacute;pite Production (app web + dashboards + recommandation)"
               data-kicker="Data"
               data-image="assets/images/pepiteprodhome.png"
@@ -311,7 +393,7 @@
             </button>
 
             <button class="projects-cinema__frame" type="button"
-              data-projects-frame data-reel="04"
+              data-projects-frame data-reel="06"
               data-title="Toys &amp; Models : Dashboard dynamique pour une entreprise"
               data-kicker="Data"
               data-image="assets/images/Toyandmodel1.png"
@@ -324,7 +406,7 @@
             </button>
 
             <button class="projects-cinema__frame" type="button"
-              data-projects-frame data-reel="05"
+              data-projects-frame data-reel="07"
               data-title="G-rard (automatisation des flux d'interaction et communication)"
               data-kicker="Automation / Backend"
               data-image="assets/images/grard.png"
@@ -344,7 +426,7 @@
           <button class="projects-cinema__control" type="button" data-projects-prev aria-label="Bobine pr&eacute;c&eacute;dente">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6 L9 12 L15 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="square"/></svg>
           </button>
-          <span class="projects-cinema__counter" data-projects-counter>01 / 05</span>
+          <span class="projects-cinema__counter" data-projects-counter>01 / 07</span>
           <button class="projects-cinema__control" type="button" data-projects-next aria-label="Bobine suivante">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6 L15 12 L9 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="square"/></svg>
           </button>
